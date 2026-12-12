@@ -1,18 +1,26 @@
 {
- "checked": "2026-11-21",
+ "checked": "2026-12-12",
  "sources": [
   {
    "title": "桃園機場 即時航班",
-   "flights": 614,
+   "flights": 613,
    "days": [
-    "2026-11-20",
-    "2026-11-21",
-    "2026-11-22"
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13"
    ],
    "missing": [],
    "extra": [
     {
-     "day": "2026-11-20",
+     "day": "2026-12-11",
+     "airport": "TPE",
+     "io": "arr",
+     "no": "BR2896",
+     "time": "18:20",
+     "other": "HKG"
+    },
+    {
+     "day": "2026-12-11",
      "airport": "TPE",
      "io": "arr",
      "no": "BR2900",
@@ -20,7 +28,23 @@
      "other": "HKG"
     },
     {
-     "day": "2026-11-20",
+     "day": "2026-12-11",
+     "airport": "TPE",
+     "io": "arr",
+     "no": "BR2908",
+     "time": "20:30",
+     "other": "MFM"
+    },
+    {
+     "day": "2026-12-11",
+     "airport": "TPE",
+     "io": "dep",
+     "no": "BR2895",
+     "time": "19:20",
+     "other": "HKG"
+    },
+    {
+     "day": "2026-12-11",
      "airport": "TPE",
      "io": "dep",
      "no": "BR2899",
@@ -28,7 +52,15 @@
      "other": "HKG"
     },
     {
-     "day": "2026-11-21",
+     "day": "2026-12-11",
+     "airport": "TPE",
+     "io": "dep",
+     "no": "BR2907",
+     "time": "21:30",
+     "other": "MFM"
+    },
+    {
+     "day": "2026-12-12",
      "airport": "TPE",
      "io": "arr",
      "no": "BR2892",
@@ -36,7 +68,15 @@
      "other": "HKG"
     },
     {
-     "day": "2026-11-21",
+     "day": "2026-12-12",
+     "airport": "TPE",
+     "io": "arr",
+     "no": "BR2906",
+     "time": "19:10",
+     "other": "MFM"
+    },
+    {
+     "day": "2026-12-12",
      "airport": "TPE",
      "io": "dep",
      "no": "BR2891",
@@ -44,7 +84,15 @@
      "other": "HKG"
     },
     {
-     "day": "2026-11-22",
+     "day": "2026-12-12",
+     "airport": "TPE",
+     "io": "dep",
+     "no": "BR2905",
+     "time": "20:10",
+     "other": "MFM"
+    },
+    {
+     "day": "2026-12-13",
      "airport": "TPE",
      "io": "arr",
      "no": "BR2900",
@@ -52,15 +100,15 @@
      "other": "HKG"
     },
     {
-     "day": "2026-11-22",
+     "day": "2026-12-13",
      "airport": "TPE",
      "io": "arr",
-     "no": "BR3397",
-     "time": "18:35",
-     "other": "AKL"
+     "no": "BR2904",
+     "time": "13:40",
+     "other": "MFM"
     },
     {
-     "day": "2026-11-22",
+     "day": "2026-12-13",
      "airport": "TPE",
      "io": "dep",
      "no": "BR2899",
@@ -68,17 +116,17 @@
      "other": "HKG"
     },
     {
-     "day": "2026-11-22",
+     "day": "2026-12-13",
      "airport": "TPE",
      "io": "dep",
-     "no": "BR3398",
-     "time": "20:25",
-     "other": "AKL"
+     "no": "BR2903",
+     "time": "14:40",
+     "other": "MFM"
     }
    ],
    "moved": [
     {
-     "day": "2026-11-20",
+     "day": "2026-12-11",
      "airport": "TPE",
      "io": "arr",
      "no": "BR17",
@@ -88,77 +136,7 @@
      "other_ours": "SFO"
     },
     {
-     "day": "2026-11-20",
-     "airport": "TPE",
-     "io": "arr",
-     "no": "BR3",
-     "published": "06:25",
-     "ours": "06:05",
-     "other": "IAD",
-     "other_ours": "IAD"
-    },
-    {
-     "day": "2026-11-20",
-     "airport": "TPE",
-     "io": "arr",
-     "no": "BR49",
-     "published": "05:05",
-     "ours": "05:25",
-     "other": "DFW",
-     "other_ours": "DFW"
-    },
-    {
-     "day": "2026-11-21",
-     "airport": "TPE",
-     "io": "arr",
-     "no": "BR157",
-     "published": "14:30",
-     "ours": "14:25",
-     "other": "KMQ",
-     "other_ours": "KMQ"
-    },
-    {
-     "day": "2026-11-21",
-     "airport": "TPE",
-     "io": "arr",
-     "no": "BR163",
-     "published": "20:55",
-     "ours": "21:00",
-     "other": "PUS",
-     "other_ours": "PUS"
-    },
-    {
-     "day": "2026-11-21",
-     "airport": "TPE",
-     "io": "arr",
-     "no": "BR17",
-     "published": "05:55",
-     "ours": "06:00",
-     "other": "SFO",
-     "other_ours": "SFO"
-    },
-    {
-     "day": "2026-11-21",
-     "airport": "TPE",
-     "io": "arr",
-     "no": "BR55",
-     "published": "05:30",
-     "ours": "05:25",
-     "other": "ORD",
-     "other_ours": "ORD"
-    },
-    {
-     "day": "2026-11-22",
-     "airport": "TPE",
-     "io": "arr",
-     "no": "BR17",
-     "published": "05:40",
-     "ours": "06:00",
-     "other": "SFO",
-     "other_ours": "SFO"
-    },
-    {
-     "day": "2026-11-22",
+     "day": "2026-12-11",
      "airport": "TPE",
      "io": "arr",
      "no": "BR258",
@@ -168,7 +146,97 @@
      "other_ours": "CNX"
     },
     {
-     "day": "2026-11-22",
+     "day": "2026-12-11",
+     "airport": "TPE",
+     "io": "arr",
+     "no": "BR3",
+     "published": "06:25",
+     "ours": "06:05",
+     "other": "IAD",
+     "other_ours": "IAD"
+    },
+    {
+     "day": "2026-12-11",
+     "airport": "TPE",
+     "io": "arr",
+     "no": "BR49",
+     "published": "05:05",
+     "ours": "05:25",
+     "other": "DFW",
+     "other_ours": "DFW"
+    },
+    {
+     "day": "2026-12-11",
+     "airport": "TPE",
+     "io": "dep",
+     "no": "BR87",
+     "published": "23:40",
+     "ours": "23:30",
+     "other": "CDG",
+     "other_ours": "CDG"
+    },
+    {
+     "day": "2026-12-12",
+     "airport": "TPE",
+     "io": "arr",
+     "no": "BR157",
+     "published": "14:30",
+     "ours": "14:25",
+     "other": "KMQ",
+     "other_ours": "KMQ"
+    },
+    {
+     "day": "2026-12-12",
+     "airport": "TPE",
+     "io": "arr",
+     "no": "BR163",
+     "published": "20:55",
+     "ours": "21:00",
+     "other": "PUS",
+     "other_ours": "PUS"
+    },
+    {
+     "day": "2026-12-12",
+     "airport": "TPE",
+     "io": "arr",
+     "no": "BR17",
+     "published": "05:55",
+     "ours": "06:00",
+     "other": "SFO",
+     "other_ours": "SFO"
+    },
+    {
+     "day": "2026-12-12",
+     "airport": "TPE",
+     "io": "arr",
+     "no": "BR55",
+     "published": "05:30",
+     "ours": "05:25",
+     "other": "ORD",
+     "other_ours": "ORD"
+    },
+    {
+     "day": "2026-12-13",
+     "airport": "TPE",
+     "io": "arr",
+     "no": "BR17",
+     "published": "05:40",
+     "ours": "06:00",
+     "other": "SFO",
+     "other_ours": "SFO"
+    },
+    {
+     "day": "2026-12-13",
+     "airport": "TPE",
+     "io": "arr",
+     "no": "BR258",
+     "published": "16:30",
+     "ours": "16:20",
+     "other": "CNX",
+     "other_ours": "CNX"
+    },
+    {
+     "day": "2026-12-13",
      "airport": "TPE",
      "io": "arr",
      "no": "BR2908",
@@ -178,7 +246,7 @@
      "other_ours": "MFM"
     },
     {
-     "day": "2026-11-22",
+     "day": "2026-12-13",
      "airport": "TPE",
      "io": "arr",
      "no": "BR35",
@@ -188,7 +256,7 @@
      "other_ours": "YYZ"
     },
     {
-     "day": "2026-11-22",
+     "day": "2026-12-13",
      "airport": "TPE",
      "io": "arr",
      "no": "BR49",
@@ -196,6 +264,16 @@
      "ours": "05:25",
      "other": "DFW",
      "other_ours": "DFW"
+    },
+    {
+     "day": "2026-12-13",
+     "airport": "TPE",
+     "io": "dep",
+     "no": "BR87",
+     "published": "23:25",
+     "ours": "23:30",
+     "other": "CDG",
+     "other_ours": "CDG"
     }
    ]
   },
@@ -203,7 +281,7 @@
    "title": "松山機場 當日航班",
    "flights": 14,
    "days": [
-    "2026-11-21"
+    "2026-12-12"
    ],
    "missing": [],
    "extra": [],
@@ -213,13 +291,13 @@
    "title": "松山機場 定期班表（週表）",
    "flights": 104,
    "days": [
-    "2026-11-21",
-    "2026-11-22",
-    "2026-11-23",
-    "2026-11-24",
-    "2026-11-25",
-    "2026-11-26",
-    "2026-11-27"
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
    ],
    "missing": [],
    "extra": [],
@@ -229,12 +307,12 @@
    "title": "清泉崗機場 當日航班",
    "flights": 2,
    "days": [
-    "2026-11-21"
+    "2026-12-12"
    ],
    "missing": [],
    "extra": [
     {
-     "day": "2026-11-21",
+     "day": "2026-12-12",
      "airport": "RMQ",
      "io": "arr",
      "no": "BR3500",
@@ -242,7 +320,7 @@
      "other": "MFM"
     },
     {
-     "day": "2026-11-21",
+     "day": "2026-12-12",
      "airport": "RMQ",
      "io": "dep",
      "no": "BR3497",
@@ -256,7 +334,7 @@
    "title": "清泉崗機場 定期班表（班號）",
    "flights": 4,
    "days": [
-    "2026-11-21"
+    "2026-12-12"
    ],
    "missing": [],
    "extra": [],
@@ -266,7 +344,7 @@
    "title": "高雄機場 當日航班",
    "flights": 16,
    "days": [
-    "2026-11-21"
+    "2026-12-12"
    ],
    "missing": [],
    "extra": [],
@@ -274,34 +352,68 @@
   },
   {
    "title": "高雄機場 定期班表（四週）",
-   "flights": 508,
+   "flights": 510,
    "days": [
-    "2026-11-21",
-    "2026-11-22",
-    "2026-11-23",
-    "2026-11-24",
-    "2026-11-25",
-    "2026-11-26",
-    "2026-11-27",
-    "2026-11-28",
-    "2026-11-29",
-    "2026-11-30",
-    "2026-12-01",
-    "2026-12-02",
-    "2026-12-03",
-    "2026-12-04",
-    "2026-12-05",
-    "2026-12-06",
-    "2026-12-07",
-    "2026-12-08",
-    "2026-12-09",
-    "2026-12-10",
-    "2026-12-11",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
    ],
-   "missing": [],
-   "extra": [],
+   "missing": [
+    {
+     "day": "2027-01-02",
+     "airport": "KHH",
+     "io": "arr",
+     "no": "BR2920",
+     "time": "09:50",
+     "other": "MFM"
+    },
+    {
+     "day": "2027-01-02",
+     "airport": "KHH",
+     "io": "dep",
+     "no": "BR2919",
+     "time": "10:50",
+     "other": "MFM"
+    }
+   ],
+   "extra": [
+    {
+     "day": "2026-12-12",
+     "airport": "KHH",
+     "io": "arr",
+     "no": "BR2920",
+     "time": "09:50",
+     "other": "MFM"
+    },
+    {
+     "day": "2026-12-12",
+     "airport": "KHH",
+     "io": "dep",
+     "no": "BR2919",
+     "time": "10:50",
+     "other": "MFM"
+    }
+   ],
    "moved": []
   }
  ]
